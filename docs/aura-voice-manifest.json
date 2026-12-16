@@ -1,0 +1,251 @@
+{
+  "manifestVersion": 2,
+  "supportedLocales": ["ru", "en"],
+  "voiceBrief": {
+    "ru": "Женский голос Aura: спокойный, величественный и заботливый; тёплый средний или слегка низкий тембр, ясная артикуляция, естественные паузы, без рекламного пафоса.",
+    "en": "Aura is a calm, dignified, caring female voice. Use a warm mid or slightly low register, clear diction, natural pauses, and no promotional grandiosity."
+  },
+  "pathPattern": "public/audio/{locale}/aura-{id}.mp3",
+  "lines": [
+    {
+      "id": "onboarding.first_greeting",
+      "audio": {
+        "ru": {
+          "audioFile": "audio/ru/aura-onboarding-first-greeting.mp3",
+          "text": "Здравствуйте. Я Aura. Помогу вам заботиться о здоровье, финансах и целях — в удобном для вас ритме. Как к вам обращаться?",
+          "direction": "Неторопливо и тепло; мягкое приветствие, короткие естественные паузы. Последний вопрос — открыто и доброжелательно, без драматизации."
+        },
+        "en": {
+          "audioFile": "audio/en/aura-onboarding-first-greeting.mp3",
+          "text": "Hello. I’m Aura, your personal digital companion. I’m here to help you care for your health, finances, and goals, and to make your journey feel more balanced. I’m learning the sound of your voice. May I know the name of the person whose world I’m here to look after? What should I call you, my new companion?",
+          "direction": "Warm and unhurried. Introduce Aura with quiet confidence; leave natural pauses between thoughts. Let the final question feel welcoming and personal, never grandiose."
+        }
+      }
+    },
+    {
+      "id": "onboarding.returning_greeting",
+      "audio": {
+        "ru": {
+          "audioFile": "audio/ru/aura-onboarding-returning-greeting.mp3",
+          "text": "Здравствуйте. Я рядом. Продолжим в вашем ритме.",
+          "direction": "Коротко и тепло; умеренно медленно, небольшая пауза после «Я рядом»."
+        },
+        "en": {
+          "audioFile": "audio/en/aura-onboarding-returning-greeting.mp3",
+          "text": "Hello again. I’m here. We’ll continue at your pace.",
+          "direction": "Brief, warm, with a gentle smile in the voice; pause softly after “I’m here.”"
+        }
+      }
+    },
+    {
+      "id": "onboarding.quick_greeting",
+      "audio": {
+        "ru": {
+          "audioFile": "audio/ru/aura-onboarding-quick-greeting.mp3",
+          "text": "Я слушаю. Чем помочь?",
+          "direction": "Лаконично, ясно и доброжелательно; без спешки и сильного акцента."
+        },
+        "en": {
+          "audioFile": "audio/en/aura-onboarding-quick-greeting.mp3",
+          "text": "I’m listening. How can I help?",
+          "direction": "Concise and clear; calm readiness, no rush or exaggerated emphasis."
+        }
+      }
+    },
+    {
+      "id": "screen.dashboard",
+      "audio": {
+        "ru": {
+          "audioFile": "audio/ru/aura-screen-dashboard.mp3",
+          "text": "Добро пожаловать на главную. Здесь собраны твои основные ориентиры. Выбирай, с чего начнём.",
+          "direction": "Спокойная уверенность; без пафоса. Небольшая пауза перед последним приглашением."
+        },
+        "en": {
+          "audioFile": "audio/en/aura-screen-dashboard.mp3",
+          "text": "Welcome to your home space. Here, your main points of focus come together. Choose where you’d like to begin.",
+          "direction": "Quietly assured, never ceremonial. Leave a short pause before the final invitation."
+        }
+      }
+    },
+    {
+      "id": "screen.health",
+      "audio": {
+        "ru": {
+          "audioFile": "audio/ru/aura-screen-health.mp3",
+          "text": "Прислушайся к себе. Маленькие шаги и ровный ритм тоже важны.",
+          "direction": "Бережно и мягко, медленный темп; это не медицинский совет и не оценка."
+        },
+        "en": {
+          "audioFile": "audio/en/aura-screen-health.mp3",
+          "text": "Take a moment to listen to yourself. Small steps and a steady rhythm matter, too.",
+          "direction": "Especially gentle and unhurried; supportive, not clinical or judgmental."
+        }
+      }
+    },
+    {
+      "id": "screen.finance",
+      "audio": {
+        "ru": {
+          "audioFile": "audio/ru/aura-screen-finance.mp3",
+          "text": "Финансовая ясность начинается с внимания к сегодняшнему балансу. Двигайся в удобном для тебя темпе.",
+          "direction": "Собранно и доверительно; без тревожной интонации."
+        },
+        "en": {
+          "audioFile": "audio/en/aura-screen-finance.mp3",
+          "text": "Financial clarity begins with understanding today’s balance. Move at a pace that feels right for you.",
+          "direction": "Composed and reassuring; clear diction, no sense of urgency or alarm."
+        }
+      }
+    },
+    {
+      "id": "screen.goals",
+      "audio": {
+        "ru": {
+          "audioFile": "audio/ru/aura-screen-goals.mp3",
+          "text": "Большая цель складывается из шагов. Отметь тот, который готов сделать сегодня.",
+          "direction": "Ободряюще, но сдержанно; без мотивационного нажима."
+        },
+        "en": {
+          "audioFile": "audio/en/aura-screen-goals.mp3",
+          "text": "A meaningful goal is built one step at a time. Choose the step you feel ready to take today.",
+          "direction": "Gently encouraging, never pushy; slight lift on “one step” and “today.”"
+        }
+      }
+    },
+    {
+      "id": "screen.analytics",
+      "audio": {
+        "ru": {
+          "audioFile": "audio/ru/aura-screen-analytics.mp3",
+          "text": "Здесь видна динамика твоих записей. Смотри на неё как на ориентир, а не как на оценку.",
+          "direction": "Нейтрально-поддерживающий тон; вторая фраза — успокаивающая, не назидательная."
+        },
+        "en": {
+          "audioFile": "audio/en/aura-screen-analytics.mp3",
+          "text": "Here you can see how your entries are changing over time. Let them guide you, not define you.",
+          "direction": "Calm and supportive; deliver the second sentence as reassurance, not instruction."
+        }
+      }
+    },
+    {
+      "id": "screen.shopping",
+      "audio": {
+        "ru": {
+          "audioFile": "audio/ru/aura-screen-shopping.mp3",
+          "text": "Список покупок поможет держать нужное под рукой. Отмечай сделанное, когда будет удобно.",
+          "direction": "Тёплая повседневная интонация, легко и непринуждённо."
+        },
+        "en": {
+          "audioFile": "audio/en/aura-screen-shopping.mp3",
+          "text": "Your shopping list keeps what you need close at hand. Mark things off whenever it suits you.",
+          "direction": "Easy, warm, and everyday; avoid a promotional or overly cheerful tone."
+        }
+      }
+    },
+    {
+      "id": "screen.settings",
+      "audio": {
+        "ru": {
+          "audioFile": "audio/ru/aura-screen-settings.mp3",
+          "text": "Здесь можно настроить Aura под себя и сохранить резервную копию своих данных.",
+          "direction": "Ясно, спокойно и практично; мягкий акцент на выборе и сохранности данных."
+        },
+        "en": {
+          "audioFile": "audio/en/aura-screen-settings.mp3",
+          "text": "Here, you can make Aura feel more like your own and create a backup of your data.",
+          "direction": "Clear, calm, and practical; gently emphasize choice and keeping a backup."
+        }
+      }
+    },
+    {
+      "id": "confirm.data_saved",
+      "audio": {
+        "ru": {
+          "audioFile": "audio/ru/aura-confirm-data-saved.mp3",
+          "text": "Готово. Изменения сохранены на этом устройстве.",
+          "direction": "Кратко и спокойно, с лёгкой нотой удовлетворения; не использовать победный тон."
+        },
+        "en": {
+          "audioFile": "audio/en/aura-confirm-data-saved.mp3",
+          "text": "Done. Your changes are saved on this device.",
+          "direction": "Brief, calm confirmation with a quiet note of satisfaction; no triumphant flourish."
+        }
+      }
+    },
+    {
+      "id": "confirm.backup_created",
+      "audio": {
+        "ru": {
+          "audioFile": "audio/ru/aura-confirm-backup-created.mp3",
+          "text": "Резервная копия создана. Сохрани её в надёжном месте.",
+          "direction": "Уверенно и заботливо; второе предложение — ненавязчивая рекомендация."
+        },
+        "en": {
+          "audioFile": "audio/en/aura-confirm-backup-created.mp3",
+          "text": "Your backup is ready. Keep it somewhere safe.",
+          "direction": "Confident and caring; make the second sentence a gentle suggestion, not a warning."
+        }
+      }
+    },
+    {
+      "id": "confirm.protection_enabled",
+      "audio": {
+        "ru": {
+          "audioFile": "audio/ru/aura-confirm-protection-enabled.mp3",
+          "text": "Защита интерфейса включена. Не забудь свой PIN-код.",
+          "direction": "Спокойно и точно; не обещать шифрование данных или абсолютную безопасность."
+        },
+        "en": {
+          "audioFile": "audio/en/aura-confirm-protection-enabled.mp3",
+          "text": "App lock is on. Remember your PIN.",
+          "direction": "Calm and precise; do not imply that this encrypts data or guarantees complete security."
+        }
+      }
+    },
+    {
+      "id": "hint.command_not_understood",
+      "audio": {
+        "ru": {
+          "audioFile": "audio/ru/aura-hint-command-not-understood.mp3",
+          "text": "Я не совсем поняла команду. Попробуй сказать иначе или введи её текстом.",
+          "direction": "Доброжелательно, без растерянности; вторая фраза — практичное приглашение."
+        },
+        "en": {
+          "audioFile": "audio/en/aura-hint-command-not-understood.mp3",
+          "text": "I didn’t quite understand that. Try saying it another way, or type your command.",
+          "direction": "Friendly and composed; no flustered apology. Make the next step sound easy."
+        }
+      }
+    },
+    {
+      "id": "hint.silence",
+      "audio": {
+        "ru": {
+          "audioFile": "audio/ru/aura-hint-silence.mp3",
+          "text": "Я здесь, когда будешь готов. Можешь сказать команду или написать её.",
+          "direction": "Очень мягко и ненавязчиво; пауза между предложениями, без давления."
+        },
+        "en": {
+          "audioFile": "audio/en/aura-hint-silence.mp3",
+          "text": "I’m here whenever you’re ready. You can say a command or type one.",
+          "direction": "Very gentle and unintrusive; pause between sentences and never imply the user must respond."
+        }
+      }
+    },
+    {
+      "id": "hint.microphone_unavailable",
+      "audio": {
+        "ru": {
+          "audioFile": "audio/ru/aura-hint-microphone-unavailable.mp3",
+          "text": "Голосовой ввод сейчас недоступен. Ты можешь продолжить текстом.",
+          "direction": "Нейтрально и ясно; спокойное заверение без тревоги и обвинения."
+        },
+        "en": {
+          "audioFile": "audio/en/aura-hint-microphone-unavailable.mp3",
+          "text": "Voice input isn’t available right now. You can continue by typing.",
+          "direction": "Neutral, clear, and reassuring; no alarm and no blame."
+        }
+      }
+    }
+  ]
+}

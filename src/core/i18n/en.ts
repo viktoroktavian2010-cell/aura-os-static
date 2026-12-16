@@ -1,0 +1,22 @@
+export const en = {
+  appName: 'Aura OS',
+  emptyTitle: 'No entries',
+  emptyDescription: 'Your data will appear here after your first action.',
+  localMode: 'Local mode',
+  retry: 'Retry',
+  onboardingTitle: 'A first introduction',
+  onboardingGreeting: 'Hello. I am Aura, your personal digital ecosystem. I am here to help you manage your health, finances, and goals, bringing harmony to your journey. I am tuning in to your voice. Tell me the name of the person whose world I will help care for. What should I call you, my new companion?',
+  onboardingNameLabel: 'What should I call you?',
+  onboardingNameSave: 'Save name',
+  onboardingSpeakName: 'Say your name',
+  voiceUnavailable: 'Speech recognition is unavailable. Type your name or command instead.',
+  audioFallback: 'If the manifest MP3 is unavailable, the line remains text-only; browser speech synthesis is disabled.',
+  profileVoiceTitle: 'Aura profile and voice',
+  userNameLabel: 'Your name',
+  greetingAudioLabel: 'Greeting audio file',
+  voiceLocaleLabel: 'Aura spoken language',
+  voiceLocaleHelp: 'This selects the language for greetings and built-in spoken lines. Voice commands are currently recognized in Russian; the application interface is currently in Russian.',
+  voicePreview: 'Preview Aura voice',
+  voicePreviewDone: 'The manifest MP3 line is playing.',
+  voicePreviewTextOnly: 'The MP3 line is unavailable. Text remains visible; browser speech synthesis is disabled.'
+} as const;
